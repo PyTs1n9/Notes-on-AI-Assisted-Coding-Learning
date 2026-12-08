@@ -1,0 +1,33 @@
+华为杯全流程简版模拟卷02 | 解释器 D:\Conda_envs\envs\BaiQing3.10AI\python.exe
+逐空还原后每题单独运行。以下为首次运行的实际输出。
+
+[S01] exit=0
+source     field  count  pct
+ check studytime      2 50.0
+ check    school      1 25.0
+ check  absences      1 25.0
+ check        G3      0  0.0
+
+[S02] exit=0
+raw deleted= 0 left= 0
+check deleted= 1 left= 0
+
+[S03] exit=0
+case_id  num__studytime  num__traveltime  cat__school_GP  cat__school_MS
+      A       -0.053372        -0.641291             1.0             0.0
+      B        1.161877         0.796755             0.0             0.0
+      C       -1.268622         3.672847             0.0             1.0
+
+[S04] exit=0
+             model       f1   recall  n_test  positive_test
+LogisticRegression 0.474576 0.424242      99             33
+          LightGBM 0.346154 0.272727      99             33
+
+[S05] exit=0
+  feature       gain
+ failures 202.355259
+      age  49.965918
+studytime  41.299552
+
+[S06] exit=0
+建议：多做基础题，多做模拟题，多做习题，多做练习题，多做模拟题，多做习题，多做练习题，多做模拟题，多做习题，多做练习题，多做模拟题，多做习题，多做练习题，多做模拟题，多做习题，多做练习题，多做

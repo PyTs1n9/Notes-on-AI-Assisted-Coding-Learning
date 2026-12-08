@@ -1,0 +1,8 @@
+case_id,absences,G3,filled_absence,replaced_absence
+A,1.0,0.0,False,False
+B,5.0,9.0,False,False
+C,30.0,10.0,False,False
+D,30.0,12.0,False,True
+E,2.0,13.0,False,False
+F,30.0,15.0,False,True
+G,30.0,16.0,True,True

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "P-E01",
+    "status": "clear",
+    "confidence": 0.98
+  },
+  {
+    "id": "P-E02",
+    "status": "damaged",
+    "confidence": 0.79
+  },
+  {
+    "id": "P-E03",
+    "status": "loose_tag",
+    "confidence": 0.91
+  },
+  {
+    "id": "P-E04",
+    "status": "damaged",
+    "confidence": 0.8
+  },
+  {
+    "id": "P-E05",
+    "status": "wrong",
+    "confidence": 0.13
+  },
+  {
+    "id": "P-E06",
+    "status": "loose_tag",
+    "confidence": "0.99"
+  },
+  {
+    "id": "P-E07",
+    "status": "clear",
+    "confidence": 1.03
+  },
+  {
+    "id": "P-E08",
+    "status": "clear",
+    "confidence": true
+  },
+  {
+    "id": "P-E09",
+    "status": "clear",
+    "confidence": 0
+  },
+  {
+    "id": "P-E10",
+    "status": "loose_tag",
+    "confidence": 0.8
+  },
+  {
+    "id": "P-E11",
+    "status": "damaged",
+    "confidence": 1
+  },
+  {
+    "id": "P-E12",
+    "status": "clear",
+    "confidence": -0.03
+  },
+  {
+    "id": "P-E13",
+    "status": "clear",
+    "confidence": 0.87
+  },
+  {
+    "id": "P-E14",
+    "status": "loose_tag",
+    "confidence": null
+  },
+  {
+    "id": "P-E15",
+    "status": "damaged",
+    "confidence": 0.82
+  },
+  {
+    "id": "P-E16",
+    "status": "clear",
+    "confidence": 0.76
+  }
+]

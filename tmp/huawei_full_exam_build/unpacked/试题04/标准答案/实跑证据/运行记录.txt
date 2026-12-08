@@ -1,0 +1,31 @@
+华为杯全流程简版模拟卷04 | 解释器 D:\Conda_envs\envs\BaiQing3.10AI\python.exe
+逐空还原后每题单独运行。以下为首次运行的实际输出。
+
+[R01] exit=0
+source  missing_rows  duplicate_rows  both
+   raw             0               0     0
+ check             3               2     1
+
+[R02] exit=0
+raw [{'school': 'GP', 'total': 349, 'high': 113, 'within_school_rate': 0.3237822349570201, 'share_of_all_high': 0.8692307692307693}, {'school': 'MS', 'total': 46, 'high': 17, 'within_school_rate': 0.3695652173913043, 'share_of_all_high': 0.13076923076923078}]
+check [{'school': 'GP', 'total': 3, 'high': 2, 'within_school_rate': 0.6666666666666666, 'share_of_all_high': 1.0}, {'school': 'MS', 'total': 2, 'high': 0, 'within_school_rate': 0.0, 'share_of_all_high': 0.0}]
+
+[R03] exit=0
+  C   weight  mean_cv_ap  rank
+0.2     none    0.552052     1
+0.2 balanced    0.548195     6
+1.5     none    0.549612     3
+1.5 balanced    0.549058     4
+8.0     none    0.549661     2
+8.0 balanced    0.549058     4 
+{'C': 0.2, 'weight': 'none', 'n_test': 79, 'test_ap': 0.6021386168213427}
+
+[R04] exit=0
+{'rows': 5, 'max_error': 8.326672684688674e-17, 'same': True}
+
+[R05] exit=0
+R05_test_by_school.csv [{'school': 'GP', 'actual_high': 30, 'false_negative': 17, 'miss_rate': 0.5666666666666667}, {'school': 'MS', 'actual_high': 3, 'false_negative': 0, 'miss_rate': 0.0}]
+R05_school_check.csv [{'school': 'GP', 'actual_high': 2, 'false_negative': 1, 'miss_rate': 0.5}, {'school': 'MS', 'actual_high': 0, 'false_negative': 0, 'miss_rate': nan}]
+
+[R06] exit=0
+{'messages': [{'role': 'user', 'content': '编号 P04，学习时间档位 2。输出 JSON 对象，含 sample_id 和中文建议 advice。'}], 'raw': '{\n  "sample_id": "P04",\n  "advice": "学习时间档位2，建议您多花时间学习，以提高学习效率。"\n}', 'used_fallback': False, 'final': {'sample_id': 'P04', 'advice': '学习时间档位2，建议您多花时间学习，以提高学习效率。'}}

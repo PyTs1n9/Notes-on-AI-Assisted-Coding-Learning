@@ -1,0 +1,5 @@
+source,school,rows,valid,invalid,invalid_pct
+raw,GP,349,349,0,0.0
+raw,MS,46,46,0,0.0
+check,GP,4,2,2,50.0
+check,MS,3,1,2,66.66666666666667

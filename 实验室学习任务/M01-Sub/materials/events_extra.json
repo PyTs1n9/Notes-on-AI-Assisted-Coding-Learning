@@ -1,0 +1,37 @@
+[
+  {
+    "id": "M01-X01",
+    "status": "clean",
+    "confidence": 0.8
+  },
+  {
+    "id": "M01-X02",
+    "status": "leftover",
+    "confidence": 0.79
+  },
+  {
+    "id": "M01-X03",
+    "status": "utensil",
+    "confidence": 1
+  },
+  {
+    "id": "M01-X04",
+    "status": "extra",
+    "confidence": 0.1
+  },
+  {
+    "id": "M01-X05",
+    "status": "clean",
+    "confidence": true
+  },
+  {
+    "id": "M01-X06",
+    "status": "leftover",
+    "confidence": -0.08
+  },
+  {
+    "id": "M01-X07",
+    "status": "utensil",
+    "confidence": null
+  }
+]

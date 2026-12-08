@@ -1,0 +1,5 @@
+source,threshold,alerts,false_negative,false_positive
+test,0.35,29,20,16
+test,0.5,15,23,5
+check,0.35,4,1,2
+check,0.5,2,2,1

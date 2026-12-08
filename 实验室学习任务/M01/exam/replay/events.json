@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01",
+    "status": "clean",
+    "confidence": 0.93
+  },
+  {
+    "id": "E02",
+    "status": "leftover",
+    "confidence": 0.91
+  },
+  {
+    "id": "E03",
+    "status": "utensil",
+    "confidence": 0.88
+  },
+  {
+    "id": "E04",
+    "status": "leftover",
+    "confidence": 0.8
+  },
+  {
+    "id": "E05",
+    "status": "utensil",
+    "confidence": 0.79
+  },
+  {
+    "id": "E06",
+    "status": "clean",
+    "confidence": 0.5
+  },
+  {
+    "id": "E07",
+    "status": "unknown",
+    "confidence": 0.9
+  },
+  {
+    "id": "E08",
+    "status": "clean",
+    "confidence": 1.1
+  },
+  {
+    "id": "E09",
+    "status": "utensil",
+    "confidence": "0.88"
+  },
+  {
+    "id": "E10",
+    "status": "utensil",
+    "confidence": 0.8
+  },
+  {
+    "id": "E11",
+    "status": "leftover",
+    "confidence": 0.79
+  },
+  {
+    "id": "E12",
+    "status": "clean",
+    "confidence": 0.8
+  }
+]

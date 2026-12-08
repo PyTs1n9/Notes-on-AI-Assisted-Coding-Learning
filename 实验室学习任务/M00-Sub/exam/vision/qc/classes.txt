@@ -1,0 +1,2 @@
+damaged
+loose_tag

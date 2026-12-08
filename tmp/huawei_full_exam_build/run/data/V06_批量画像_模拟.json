@@ -1,0 +1,12 @@
+[
+  {
+    "sample_id": "P05A",
+    "studytime": 1,
+    "failures": 2
+  },
+  {
+    "sample_id": "P05B",
+    "studytime": 3,
+    "failures": 0
+  }
+]
