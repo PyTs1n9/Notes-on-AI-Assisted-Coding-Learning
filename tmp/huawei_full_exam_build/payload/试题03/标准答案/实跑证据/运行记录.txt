@@ -1,0 +1,34 @@
+华为杯全流程简版模拟卷03 | 解释器 D:\Conda_envs\envs\BaiQing3.10AI\python.exe
+逐空还原后每题单独运行。以下为首次运行的实际输出。
+
+[Q01] exit=0
+source school  rows  valid  invalid  invalid_pct
+   raw     GP   349    349        0     0.000000
+   raw     MS    46     46        0     0.000000
+ check     GP     4      2        2    50.000000
+ check     MS     3      1        2    66.666667
+
+[Q02] exit=0
+raw {'filled_absence': 0, 'replaced_absence': 5}
+check {'filled_absence': 1, 'replaced_absence': 3}
+
+[Q03] exit=0
+split  rows  positive  positive_rate  combined_flag
+train   237        78       0.329114             41
+valid    79        26       0.329114             10
+ test    79        26       0.329114             20
+
+[Q04] exit=0
+ threshold  alerts   recall
+      0.25      60 0.961538
+      0.35      12 0.307692
+      0.40      12 0.307692
+      0.50      10 0.269231 
+{'threshold': 0.4, 'alert_budget': 20, 'n_test': 79, 'alerts': 24, 'recall': 0.5769230769230769}
+
+[Q05] exit=0
+Q05_top3.csv [{'sample_id': 'U153', 'probability': 0.8921120644724722}, {'sample_id': 'U390', 'probability': 0.7961612246611585}, {'sample_id': 'U146', 'probability': 0.766904063735108}]
+Q05_rank_check.csv [{'sample_id': 'X04', 'probability': 0.61}, {'sample_id': 'X03', 'probability': 0.54}, {'sample_id': 'X02', 'probability': 0.4}]
+
+[Q06] exit=0
+{'messages': [{'role': 'user', 'content': '编号 P03，挂科 1 次。仅输出两行：样本：编号，再换行写建议：一句建议。'}], 'raw': '样本：编号，再换行写建议：建议挂科的学生需要更加努力地学习，以确保他们能够达到预期的水平。', 'used_fallback': True, 'advice': '先复习上一单元错题，再整理两道仍做错的题。', 'checks': {'valid': True, 'wrong_id': False, 'blank_advice': False, 'extra_line': False}}

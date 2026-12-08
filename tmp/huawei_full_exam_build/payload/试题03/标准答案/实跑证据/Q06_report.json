@@ -1,0 +1,17 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "编号 P03，挂科 1 次。仅输出两行：样本：编号，再换行写建议：一句建议。"
+    }
+  ],
+  "raw": "样本：编号，再换行写建议：建议挂科的学生需要更加努力地学习，以确保他们能够达到预期的水平。",
+  "used_fallback": true,
+  "advice": "先复习上一单元错题，再整理两道仍做错的题。",
+  "checks": {
+    "valid": true,
+    "wrong_id": false,
+    "blank_advice": false,
+    "extra_line": false
+  }
+}

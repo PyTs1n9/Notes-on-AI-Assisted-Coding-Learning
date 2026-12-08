@@ -1,0 +1,35 @@
+华为杯全流程简版模拟卷ez | 解释器 D:\Conda_envs\envs\BaiQing3.10AI\python.exe
+逐空还原后每题单独运行。以下为首次运行的实际输出。
+
+[J01] exit=0
+GP four_bins_match= True
+MS four_bins_match= True
+school   band  count   pct
+    GP   0--5     40 11.46
+    GP  6--10    119 34.09
+    GP 11--15    153 43.83
+    GP 16--20     37 10.60
+    MS   0--5      6 13.04
+    MS  6--10     21 45.65
+    MS 11--15     16 34.78
+    MS 16--20      3  6.52
+
+[J02] exit=0
+raw rows= 395 high= 130
+check rows= 5 high= 2
+
+[J03] exit=0
+{'train_rows': 296, 'test_rows': 99, 'train_positive': 97, 'test_positive': 33, 'train_center': [-1.6503315230914488e-16, 3.600723323108616e-17, 9.00180830777154e-17, -8.191645560072101e-16], 'test_center': [0.0387926237321079, 0.3605062256740628, 0.0721379463834062, 0.07995579806418605]}
+
+[J04] exit=0
+{'accuracy': 0.7373737373737373, 'recall': 0.36363636363636365}
+
+[J05] exit=0
+source  threshold  alerts  false_negative  false_positive
+  test       0.35      29              20              16
+  test       0.50      15              23               5
+ check       0.35       4               1               2
+ check       0.50       2               2               1
+
+[J06] exit=0
+复习建议：首先，要制定一个合理的学习计划，合理安排时间，避免过度学习；其次，要注重基础知识的学习，多做练习题，多做模拟题，多做历年真题；最后，要注重学习方法，多看书，多做笔记，多做练习题，多做模拟题，多做历年真题。

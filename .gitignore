@@ -26,4 +26,7 @@ desktop.ini
 
 # 本地量化模型，仅保留本机文件
 /比赛/华为杯/比赛相关/轻量量化模型/qwen2-0_5b-instruct-q4_k_m.gguf
+/比赛/华为杯/卷子/比赛相关/轻量量化模型/**/*.gguf
 /考试/第二次考试/qwen2-0_5b-instruct-q4_k_m.gguf
+# 超大提交压缩包，仅保留本机文件（超过 GitHub/Gitee 100MB 单文件上限）
+/考试/第三次考试/许栋景.zip

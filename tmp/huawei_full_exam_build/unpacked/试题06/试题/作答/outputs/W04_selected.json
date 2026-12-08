@@ -1,0 +1,5 @@
+{
+  "winner": "LightGBM",
+  "n_test": 79,
+  "test_ap": 0.5111795710750667
+}

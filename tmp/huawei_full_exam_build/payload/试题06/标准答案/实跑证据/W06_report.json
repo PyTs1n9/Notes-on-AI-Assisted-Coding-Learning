@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "根据以下匿名画像写一句中文学习建议，只输出建议。\n{\"sample_id\": \"P06\", \"studytime\": 2, \"failures\": 1, \"probability\": 0.4, \"threshold\": 0.4, \"alert\": true}"
+    }
+  ],
+  "raw_reply": "建议您在学习过程中保持耐心和毅力，不要轻易放弃。",
+  "final": {
+    "sample_id": "P06",
+    "probability": 0.4,
+    "threshold": 0.4,
+    "alert": true,
+    "advice": "建议您在学习过程中保持耐心和毅力，不要轻易放弃。"
+  }
+}

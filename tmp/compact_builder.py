@@ -1,0 +1,10 @@
+from pathlib import Path
+p = Path(r"D:\Code\Python\人工智能基础\build_qa_doc.py")
+s = p.read_text(encoding="utf-8")
+s = s.replace("def set_cell_margins(cell, top=90, start=110, bottom=90, end=110):", "def set_cell_margins(cell, top=70, start=110, bottom=70, end=110):")
+s = s.replace("p.paragraph_format.space_after = Pt(3)\n        run = p.add_run(f\"{q['number']:03d}. {q['question']}\")", "p.paragraph_format.space_after = Pt(2)\n        p.paragraph_format.line_spacing = 1.0\n        run = p.add_run(f\"{q['number']:03d}. {q['question']}\")")
+s = s.replace("p.paragraph_format.left_indent = Inches(0.08)\n                p.paragraph_format.space_after = Pt(1)", "p.paragraph_format.left_indent = Inches(0.08)\n                p.paragraph_format.space_after = Pt(0)\n                p.paragraph_format.line_spacing = 1.0")
+s = s.replace("p.alignment = WD_ALIGN_PARAGRAPH.CENTER\n        p.paragraph_format.space_after = Pt(2)\n        r = p.add_run(ans)", "p.alignment = WD_ALIGN_PARAGRAPH.CENTER\n        p.paragraph_format.space_after = Pt(1)\n        p.paragraph_format.line_spacing = 1.0\n        r = p.add_run(ans)")
+s = s.replace("p.alignment = WD_ALIGN_PARAGRAPH.CENTER\n            p.paragraph_format.space_after = Pt(0)\n            r = p.add_run(ans_text)", "p.alignment = WD_ALIGN_PARAGRAPH.CENTER\n            p.paragraph_format.space_after = Pt(0)\n            p.paragraph_format.line_spacing = 1.0\n            r = p.add_run(ans_text)")
+p.write_text(s, encoding="utf-8")
+print("compacted")

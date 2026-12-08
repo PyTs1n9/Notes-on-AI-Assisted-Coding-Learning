@@ -1,0 +1,9 @@
+source,band,count
+raw,0--5,46
+raw,6--10,140
+raw,11--15,169
+raw,16--20,40
+check,0--5,2
+check,6--10,1
+check,11--15,0
+check,16--20,1

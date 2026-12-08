@@ -1,0 +1,3 @@
+source,raw_rows,kept_rows,high,retention,risk_rate
+raw,395,395,130,1.0,0.3291139240506329
+check,6,4,2,0.6666666666666666,0.5

@@ -1,0 +1,10 @@
+{
+  "features": [
+    "studytime",
+    "failures",
+    "age",
+    "traveltime"
+  ],
+  "test_rows": 79,
+  "test_high": 26
+}

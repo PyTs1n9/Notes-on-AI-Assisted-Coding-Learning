@@ -1,0 +1,37 @@
+[
+  {
+    "id": "X-01",
+    "status": "loose_tag",
+    "confidence": 0.91
+  },
+  {
+    "id": "X-02",
+    "status": "damaged",
+    "confidence": 0.8
+  },
+  {
+    "id": "X-03",
+    "status": "wrong",
+    "confidence": 0.13
+  },
+  {
+    "id": "X-04",
+    "status": "loose_tag",
+    "confidence": "0.99"
+  },
+  {
+    "id": "X-05",
+    "status": "clear",
+    "confidence": 1.03
+  },
+  {
+    "id": "X-06",
+    "status": "clear",
+    "confidence": true
+  },
+  {
+    "id": "X-07",
+    "status": "clear",
+    "confidence": 0.98
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "编号 P04，学习时间档位 2。输出 JSON 对象，含 sample_id 和中文建议 advice。"
+    }
+  ],
+  "raw": "{\n  \"sample_id\": \"P04\",\n  \"advice\": \"学习时间档位2，建议您多花时间学习，以提高学习效率。\"\n}",
+  "used_fallback": false,
+  "final": {
+    "sample_id": "P04",
+    "advice": "学习时间档位2，建议您多花时间学习，以提高学习效率。"
+  }
+}
