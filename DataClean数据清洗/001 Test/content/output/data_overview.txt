@@ -1,0 +1,22 @@
+行数：150列数：7缺失值：student_id         0
+gender             2
+math_score         3
+python_score       2
+ai_score           3
+attendance_rate    2
+final_level        2
+dtype: int64字段类型：student_id          object
+gender              object
+math_score         float64
+python_score       float64
+ai_score           float64
+attendance_rate    float64
+final_level         object
+dtype: object字段类型：  student_id gender  math_score  ...  ai_score  attendance_rate  final_level
+0      S0001    NaN        66.0  ...      54.0             0.89            C
+1      S0002      男        62.0  ...      91.0             0.90            C
+2      S0003      男        58.0  ...      78.0             0.96            C
+3      S0004      女        68.0  ...      65.0             0.80            C
+4      S0005      男        65.0  ...      71.0             0.89            B
+
+[5 rows x 7 columns]
