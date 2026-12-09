@@ -1,0 +1,5 @@
+zone,rows_before,rows_after,units_before,units_after
+east,5,5,265,265
+north,4,4,225,225
+south,5,5,194,194
+west,4,4,162,162
