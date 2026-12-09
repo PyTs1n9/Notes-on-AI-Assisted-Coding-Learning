@@ -1,7 +1,7 @@
+import os
 import sys
 import torch
 import torchvision
-import os
 
 base = os.path.dirname(os.path.abspath(__file__))
 env_path = os.path.join(base, 'env.txt')

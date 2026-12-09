@@ -1,0 +1,10 @@
+[
+  {
+    "page_content": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"UTF-8\">\n<title>常见疾病与症状</title>\n</head>\n<body>\n<ul class=\"disease-list\">\n    <li class=\"disease-item\">\n        <span class=\"disease-name\">感冒</span>\n        <span class=\"symptoms\">咳嗽、流鼻涕、打喷嚏、喉咙痛、发烧</span>\n    </li>\n</ul>\n</body>\n</html>\n\n",
+    "metadata": {
+      "source": "D:\\Code\\Python\\人工智能基础\\随手训练\\组会文件\\test.html"
+    }
+  }
+]
+
+

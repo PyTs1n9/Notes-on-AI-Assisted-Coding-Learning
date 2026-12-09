@@ -1,0 +1,42 @@
+{
+  "raw_rows": 218,
+  "removed_duplicates": 6,
+  "out_of_range": {
+    "arrivals": 3,
+    "temp_c": 2
+  },
+  "out_of_range_values": {
+    "arrivals": [
+      {
+        "slot_id": "S006",
+        "value": -2.0
+      },
+      {
+        "slot_id": "S007",
+        "value": 615.0
+      },
+      {
+        "slot_id": "S008",
+        "value": 601.0
+      }
+    ],
+    "temp_c": [
+      {
+        "slot_id": "S009",
+        "value": 45.1
+      },
+      {
+        "slot_id": "S010",
+        "value": -26.0
+      }
+    ]
+  },
+  "missing_after": {
+    "slot_id": 0,
+    "arrivals": 4,
+    "rain": 0,
+    "temp_c": 6,
+    "promo_day": 0,
+    "dispatched": 0
+  }
+}

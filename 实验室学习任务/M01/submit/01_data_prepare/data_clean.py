@@ -1,48 +1,37 @@
-from pathlib import Path
-import json
-
+# 清理 prep_raw.csv。
+# 删除完全重复的记录。
+# 预约人数超出 0～500 人、气温超出 −20～50 ℃的值置空，原有缺失保留。
+# 保留场次编号、备餐量及各字段原单位。
+# 记录清洗前的行数、删去的行数，以及各字段的超界值和清洗后的缺失值数量。
 import pandas as pd
+from pathlib import Path
 
-output_dir = Path(__file__).resolve().parent
-csv_path = output_dir.parent.parent / "exam" / "tables" / "prep_raw.csv"
+base = Path(__file__).resolve().parent
+input_path = base.parent.parent / 'exam' / 'tables' / 'prep_raw.csv'
+output_csv_path = base / 'prep_clean.csv'
 
-# 按字符串读取，保留场次编号以及数值的原始写法。
-df = pd.read_csv(csv_path, dtype="string")
-rows_before = len(df)
+df_raw = pd.read_csv(input_path)
+df = df_raw.copy()
+dup_count = df.duplicated().sum()
+df = df.drop_duplicates()
 
-# 按所有字段去重，保留第一次出现的记录及原有顺序。
-df = df.drop_duplicates().copy()
-rows_removed = rows_before - len(df)
-missing_before = df.isna().sum().astype(int).to_dict()
+outline_bookings = (df['bookings'] < 0) | (df['bookings'] > 500)
+outline_bookings_count = outline_bookings.sum()
+outline_bookings_value = df.loc[outline_bookings, "bookings"].tolist()
+outline_temp = (df['temp_c'] < -20) | (df['temp_c'] > 50)
+outline_temp_count = outline_temp.sum()
+outline_temp_value = df.loc[outline_temp, "temp_c"].tolist()
 
-limits = {"bookings": (0, 500), "temp_c": (-20, 50)}
-out_of_range_counts = {}
-out_of_range_details = {}
-
-for column, (lower, upper) in limits.items():
-	values = pd.to_numeric(df[column], errors="raise")
-	invalid = ((values < lower) | (values > upper)).fillna(False)
-	out_of_range_counts[column] = int(invalid.sum())
-	out_of_range_details[column] = (
-		df.loc[invalid, ["service_id", column]]
-		.rename(columns={column: "原值"})
-		.to_dict(orient="records")
-	)
-	df.loc[invalid, column] = pd.NA
+df['bookings'] = df['bookings'].where(df['bookings'].between(0, 500))
+df['temp_c'] = df['temp_c'].where(df['temp_c'].between(-20, 50))
 
 report = {
-	"清洗前行数": rows_before,
-	"删除重复行数": rows_removed,
-	"清洗后行数": len(df),
-	"统计口径": "先按整行去重，再将超界值置空；字段统计基于去重后的记录。",
-	"有效范围（包含端点）": {"bookings（人）": [0, 500], "temp_c（℃）": [-20, 50]},
-	"超界值数量": out_of_range_counts,
-	"超界值明细": out_of_range_details,
-	"去重后原有缺失值数量": missing_before,
-	"清洗后缺失值数量": df.isna().sum().astype(int).to_dict(),
+	"清洗前行数": df_raw.shape[0],
+	"清洗后行数": df.shape[0],
+	"删去的行数": int(dup_count),
+	"各字段超界数量": {'bookings': int(outline_bookings_count), 'temp_c': int(outline_temp_count)},
+	"各字段的超界值": {'bookings': outline_bookings_value, 'temp_c': outline_temp_value},
+	"清洗后的缺失值数量": int(df.isnull().sum().sum()),
 }
 
-df.to_csv(output_dir / "prep_clean.csv", index=False, encoding="utf-8-sig")
-text = json.dumps(report, ensure_ascii=False, indent=2)
-(output_dir / "prep_clean_report.json").write_text(text + "\n", encoding="utf-8")
-print(text)
+df.to_csv(output_csv_path, encoding='utf-8', index=False)

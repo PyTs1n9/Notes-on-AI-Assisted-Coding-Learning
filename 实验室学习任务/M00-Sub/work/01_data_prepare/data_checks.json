@@ -1,0 +1,14 @@
+{
+  "train": {
+    "image_count": 70,
+    "label_count": 70,
+    "missing_labels": [],
+    "orphan_labels": []
+  },
+  "val": {
+    "image_count": 21,
+    "label_count": 21,
+    "missing_labels": [],
+    "orphan_labels": []
+  }
+}
