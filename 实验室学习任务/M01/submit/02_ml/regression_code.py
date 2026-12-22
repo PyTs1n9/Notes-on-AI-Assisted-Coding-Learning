@@ -6,7 +6,7 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LinearRegression, Ridge
 from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
-from sklearn.metrics import mean_absolute_error, mean_squared_error, root_mean_squared_error, r2_score
+from sklearn.metrics import mean_absolute_error, root_mean_squared_error, r2_score
 
 base = os.path.dirname(os.path.abspath(__file__))
 parent_base = os.path.dirname(base)
@@ -39,8 +39,11 @@ preds = {
 	"service_id": id_test.values,
 	"actual_portions": y_test.values
 }
+
 for name, model in models.items():
-	pipe = Pipeline([('pre', pre), ('model', model)])
+	pipe = Pipeline(
+		[('pre', pre), ('model', model)]
+	)
 	pipe.fit(X_train, y_train)
 	y_pred = pipe.predict(X_test)
 	results[name] = {

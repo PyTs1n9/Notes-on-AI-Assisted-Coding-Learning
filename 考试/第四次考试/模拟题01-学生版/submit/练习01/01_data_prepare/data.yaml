@@ -1,0 +1,23 @@
+train: D:/Code/Python/人工智能基础/考试/第四次考试/模拟题01-学生版/练习资源/目标检测数据/images/train
+val: D:/Code/Python/人工智能基础/考试/第四次考试/模拟题01-学生版/练习资源/目标检测数据/images/val
+nc: 19
+names:
+  0: aeroplane
+  1: bicycle
+  2: bird
+  3: boat
+  4: bottle
+  5: bus
+  6: car
+  7: cat
+  8: chair
+  9: cow
+  10: dog
+  11: horse
+  12: motorbike
+  13: person
+  14: potted plant
+  15: sheep
+  16: sofa
+  17: train
+  18: tv/monitor

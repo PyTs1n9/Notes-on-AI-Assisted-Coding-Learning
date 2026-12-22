@@ -1,0 +1,12 @@
+Python: 3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]
+NumPy: 2.2.5
+Pandas: 2.3.3
+scikit-learn: 1.7.2
+Matplotlib: 3.10.7
+OpenCV: 5.0.0
+PyTorch: 2.11.0+cu128
+torchvision: 0.26.0+cu128
+Ultralytics: 8.4.190
+Pillow: 12.3.0
+PyYAML: 6.0.3
+tqdm: 4.67.1
