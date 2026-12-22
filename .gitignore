@@ -33,3 +33,23 @@ desktop.ini
 # 含 Flickr API 密钥的脚本，仅保留本机文件（2026-12-08 已从全部历史清除）
 /考试/第三次考试/flowers_dataset/train/dandelion/flickr.py
 /考试/第三次考试/flowers_dataset/val/dandelion/flickr.py
+
+# 本地数据集与训练图片，仅保留本机文件；CSV 文件按当前要求保留
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.gif
+*.tif
+*.tiff
+*.avif
+
+# 本地模型与训练权重，仅保留本机文件
+*.gguf
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
